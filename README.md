@@ -1,7 +1,5 @@
 # Better Impermanence
 
-**Live:** [betterimpermanence.com](https://www.betterimpermanence.com/)
-
 A personal blog I built for Alissa Doyle. She writes and publishes posts in a
 hosted CMS without touching code, and the site is statically generated with
 Next.js.
